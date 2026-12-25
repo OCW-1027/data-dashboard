@@ -652,7 +652,7 @@ JA.update({
 
 # ── 추가 문구 (3차) ──
 JA.update({
-    """⚠️ **2026년 4월 현재 체크포인트**: 일드커브 상태, 크레딧 스프레드, VIX를 매일 확인하세요. 🏠 종합 대시보드에서 3개 차트를 한 화면에 볼 수 있습니다.""": """⚠️ **現時点のチェックポイント**: イールドカーブの状態、クレジットスプレッド、VIXを毎日確認してください。🏠 総合ダッシュボードで3つのチャートを1画面で見られます。""",
+    """⚠️ **매일 확인할 체크포인트**: 일드커브 상태, 크레딧 스프레드, VIX를 매일 확인하세요. 🏠 종합 대시보드에서 3개 차트를 한 화면에 볼 수 있습니다.""": """⚠️ **現時点のチェックポイント**: イールドカーブの状態、クレジットスプレッド、VIXを毎日確認してください。🏠 総合ダッシュボードで3つのチャートを1画面で見られます。""",
     """- **Fear & Greed**: [CNN](https://money.cnn.com/data/fear-and-greed/) | **AAII 심리**: [AAII](https://www.aaii.com/sentimentsurvey) | **FINRA 마진**: [FINRA](https://www.finra.org/investors/learn-to-invest/advanced-investing/margin-statistics)""": """- **Fear & Greed**: [CNN](https://money.cnn.com/data/fear-and-greed/) | **AAII センチメント**: [AAII](https://www.aaii.com/sentimentsurvey) | **FINRA 信用取引**: [FINRA](https://www.finra.org/investors/learn-to-invest/advanced-investing/margin-statistics)""",
 })
 
